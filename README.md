@@ -1,5 +1,7 @@
 # Utilizing Multiple Logistic Regression and Linear Probability Modeling to Understand the Diagnostics of Turnover Intention in the Federal Government
 
+***Christopher Keesee, MPS-IO***
+
 Through using various logistic regression and linear probability modeling to analyze federal employee turnover sentiment, it was found that six variables explain 50% of the model variance in overall turnover intent (Agency transfer + departure). Intrinsic Work Experience & Pay Satisfaction tied for first in the Dominance Analysis. However, when diagnosing what is associated with federal government departure, rather than the inclusion of agency transfer, pay satisfaction was the clear driver in the model. There were only four variables that explained 50% of the model variance.
 
 ***Understanding the Business Problem:*** The idea of this research was to determine which variables explain the greatest variance regarding employee turnover intention. Voluntary turnover costs United States businesses approximately $1 trillion every year in additional expenses related to productivity losses and replacement (McFeely & Wigert, 2019). Therefore, this research diagnoses the key reasons associated with increased odds of voluntary turnover intention. This allows federal agencies to reference a workforce development framework to avoid preventable expenses.
@@ -196,3 +198,11 @@ Jeon, S. H., & Robertson, P. J. (2013). Should I stay or should I go: The impact
 McFeely, S., & Wigert, B. (2019, March 13). *This fixable problem costs U.S. businesses $1 trillion*. Gallup. https://www.gallup.com/workplace/247391/fixable-problem-costs-businesses-trillion.aspx
 
 U.S. Office of Personnel Management. (2023, 2024). *Federal Employee Viewpoint Survey public release data file* [Data set]. https://www.opm.gov/fevs/public-data-file
+
+## Tools
+
+Python (pandas, NumPy, SciPy, statsmodels, scikit-learn).
+
+## License
+
+MIT. See `LICENSE`.
