@@ -1,0 +1,21 @@
+composite,items,reliability,type
+Leaders Lead,5,0.931,Cronbach alpha
+Supervisors,5,0.948,Cronbach alpha
+Intrinsic Work Experience,5,0.887,Cronbach alpha
+Performance Confidence Index,4,0.923,Cronbach alpha
+Employee Development,2,0.596,Pearson r (2 items)
+Employee Voice,3,0.814,Cronbach alpha
+Employee Welfare,3,0.801,Cronbach alpha
+Work-Life Support,4,0.78,Cronbach alpha
+Resilience,4,0.83,Cronbach alpha
+Innovation,4,0.867,Cronbach alpha
+Autonomy,2,0.757,Pearson r (2 items)
+Accountability,2,0.549,Pearson r (2 items)
+Goal Clarity,2,0.608,Pearson r (2 items)
+Performance Feedback,3,0.845,Cronbach alpha
+Recognition,3,0.86,Cronbach alpha
+Communication,3,0.873,Cronbach alpha
+Cooperation,2,0.622,Pearson r (2 items)
+Customer Responsiveness,2,0.809,Pearson r (2 items)
+Merit Principles,2,0.617,Pearson r (2 items)
+Performance Resources,3,0.739,Cronbach alpha

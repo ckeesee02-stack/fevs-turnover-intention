@@ -1,0 +1,5 @@
+check,n,r2,pay_percent,iwe_percent,spearman_vs_main,note
+A: Intrinsic Work Experience without Q3,485241,0.19898,12.04,9.74,0.9987,
+B: VIF-removed composites added back (24 terms),485203,0.20258,11.15,10.76,0.9961,Communication rank 8; Resilience rank 10; Innovation rank 12
+C: DLEAVING = B coded as leaving,548703,0.1733,9.0,11.55,0.9935,
+F: overall-attitude items added (mediation),470143,,,,,McFadden 0.1821 -> 0.2339; Pay std coef -0.378 -> -0.274

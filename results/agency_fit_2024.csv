@@ -1,0 +1,9 @@
+statistic,value
+n,485203
+Outcome = 1 (C or D),118787
+Outcome = 0 (A),366416
+McFadden pseudo R-squared,0.1821
+Nagelkerke R-squared,0.2732
+AUC,0.784
+Linear probability model R-squared,0.20244
+Weights,Unweighted; POSTWT not used

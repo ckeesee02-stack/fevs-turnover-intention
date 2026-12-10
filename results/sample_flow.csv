@@ -1,0 +1,13 @@
+year,step,n
+2024,Respondents in the public file,674207
+2024,Missing DLEAVING (excluded),41909
+2024,"DLEAVING = B, planning to leave for other reasons (excluded)",75213
+2024,Missing at least one composite (excluded),50716
+2024,Missing a standalone item or Q91 (excluded),21166
+2024,Final analysis sample,485203
+2023,Respondents in the public file,625568
+2023,Missing DLEAVING (excluded),40645
+2023,"DLEAVING = B, planning to leave for other reasons (excluded)",68027
+2023,Missing at least one composite (excluded),47639
+2023,Missing a standalone item or Q91 (excluded),19781
+2023,Final analysis sample,449476

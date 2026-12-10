@@ -1,0 +1,211 @@
+predictor_1,predictor_2,relationship,min_difference,max_difference
+Leaders Lead,Supervisors,Neither completely dominates,-1.5873179600972565e-05,0.011080752256588822
+Leaders Lead,Intrinsic Work Experience,Neither completely dominates,-0.003092712247614114,0.00032389390878299895
+Leaders Lead,Performance Confidence Index,Leaders Lead completely dominates Performance Confidence Index,0.00017328044926308295,0.012817014904126569
+Leaders Lead,Employee Development,Leaders Lead completely dominates Employee Development,1.9082187277048163e-05,0.004970272145234548
+Leaders Lead,Employee Voice,Leaders Lead completely dominates Employee Voice,0.0002688135578183329,0.002738287421638702
+Leaders Lead,Employee Welfare,Leaders Lead completely dominates Employee Welfare,9.110180535866486e-05,0.01008692552312883
+Leaders Lead,Work-Life Support,Neither completely dominates,-0.0008565795411133725,0.002119119715274436
+Leaders Lead,Autonomy,Leaders Lead completely dominates Autonomy,6.38299313508936e-05,0.011822214805416696
+Leaders Lead,Accountability,Leaders Lead completely dominates Accountability,0.00011417059038311417,0.010042092999201203
+Leaders Lead,Goal Clarity,Leaders Lead completely dominates Goal Clarity,0.00022980421890113345,0.007731280236220503
+Leaders Lead,Performance Feedback,Leaders Lead completely dominates Performance Feedback,0.0002256339475308483,0.008957942530730772
+Leaders Lead,Recognition,Neither completely dominates,-0.000584230438754163,0.0022874445834473317
+Leaders Lead,Cooperation,Neither completely dominates,-0.0004336879627489937,0.015197227111539136
+Leaders Lead,Customer Responsiveness,Leaders Lead completely dominates Customer Responsiveness,8.784177484769118e-05,0.01336734546183877
+Leaders Lead,Merit Principles,Leaders Lead completely dominates Merit Principles,8.649094542878544e-05,0.00912936731888377
+Leaders Lead,Performance Resources,Neither completely dominates,-0.0002792723582172932,0.00863567726537393
+Leaders Lead,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Leaders Lead",-0.012568553554117873,-0.007640231063854447
+Leaders Lead,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-7.964817542794461e-05,0.006108940876911342
+Leaders Lead,The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.0003608890238531101,0.005850408455871141
+Leaders Lead,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0001637765900363783,0.021105322479642957
+Supervisors,Intrinsic Work Experience,Intrinsic Work Experience completely dominates Supervisors,-0.013673089706680495,-0.0012137524814454861
+Supervisors,Performance Confidence Index,Neither completely dominates,-0.0018503699299190837,0.0027199258469282096
+Supervisors,Employee Development,Neither completely dominates,-0.006298980691950059,0.0005707264970357707
+Supervisors,Employee Voice,Neither completely dominates,-0.009303198660496434,0.00047180740601766163
+Supervisors,Employee Welfare,Neither completely dominates,-0.003412704300299104,0.0008015268898456142
+Supervisors,Work-Life Support,Neither completely dominates,-0.009944295442275326,6.843128513243923e-05
+Supervisors,Autonomy,Neither completely dominates,-0.0020664537989196763,0.0008509506139578668
+Supervisors,Accountability,Neither completely dominates,-0.0016014121808897823,0.0005032873446736037
+Supervisors,Goal Clarity,Neither completely dominates,-0.003692776246566755,0.0005704068279152215
+Supervisors,Performance Feedback,Neither completely dominates,-0.0025886272730598243,0.0004647722443342113
+Supervisors,Recognition,Neither completely dominates,-0.01029881373805274,0.00019061662146822866
+Supervisors,Cooperation,Neither completely dominates,-0.0005273350761480083,0.004116474854950314
+Supervisors,Customer Responsiveness,Neither completely dominates,-0.0014529262447205878,0.0030309215567791304
+Supervisors,Merit Principles,Neither completely dominates,-0.0032104975995860784,0.000598278989223374
+Supervisors,Performance Resources,Neither completely dominates,-0.003050224486235941,0.000544227438155645
+Supervisors,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Supervisors",-0.020388906764398865,-0.010375309199117513
+Supervisors,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.006172664316707519,0.00030645159376824216
+Supervisors,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Supervisors,-0.006552858964282586,-4.666074939498749e-05
+Supervisors,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0007668811683726427,0.010024570223054134
+Intrinsic Work Experience,Performance Confidence Index,Intrinsic Work Experience completely dominates Performance Confidence Index,0.0013249793660515888,0.015409352354218241
+Intrinsic Work Experience,Employee Development,Intrinsic Work Experience completely dominates Employee Development,0.0013047915376231678,0.007374109014730436
+Intrinsic Work Experience,Employee Voice,Intrinsic Work Experience completely dominates Employee Voice,0.0013249667690578212,0.004369891046184061
+Intrinsic Work Experience,Employee Welfare,Intrinsic Work Experience completely dominates Employee Welfare,0.001096632883452929,0.01269165331214312
+Intrinsic Work Experience,Work-Life Support,Intrinsic Work Experience completely dominates Work-Life Support,0.0001978813899247249,0.0041477451452200526
+Intrinsic Work Experience,Autonomy,Intrinsic Work Experience completely dominates Autonomy,0.0013308815716083083,0.014414552255508369
+Intrinsic Work Experience,Accountability,Intrinsic Work Experience completely dominates Accountability,0.0013310527610079018,0.012634430449292876
+Intrinsic Work Experience,Goal Clarity,Intrinsic Work Experience completely dominates Goal Clarity,0.001332055185073143,0.010323617686312176
+Intrinsic Work Experience,Performance Feedback,Intrinsic Work Experience completely dominates Performance Feedback,0.001329482766848973,0.01108446243362067
+Intrinsic Work Experience,Recognition,Intrinsic Work Experience completely dominates Recognition,0.00023690760150021223,0.003978161252348365
+Intrinsic Work Experience,Cooperation,Intrinsic Work Experience completely dominates Cooperation,0.0009418630065597053,0.01778956456163081
+Intrinsic Work Experience,Customer Responsiveness,Intrinsic Work Experience completely dominates Customer Responsiveness,0.001214619954268012,0.015959682911930444
+Intrinsic Work Experience,Merit Principles,Intrinsic Work Experience completely dominates Merit Principles,0.001116477776977605,0.011721704768975442
+Intrinsic Work Experience,Performance Resources,Intrinsic Work Experience completely dominates Performance Resources,0.0011132460494764004,0.011228014715465603
+Intrinsic Work Experience,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Intrinsic Work Experience",-0.011663792671820515,-0.004941376903935618
+Intrinsic Work Experience,My organization is successful at accomplishing its mission (Q37),Intrinsic Work Experience completely dominates My organization is successful at accomplishing its mission (Q37),0.0011431850167935576,0.008701278327003015
+Intrinsic Work Experience,The approval process in my organization allows timely delivery of my work (Q41),Intrinsic Work Experience completely dominates The approval process in my organization allows timely delivery of my work (Q41),0.000805525309681171,0.008442745905962813
+Intrinsic Work Experience,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)","Intrinsic Work Experience completely dominates Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",0.0010345931918582518,0.02369765992973463
+Performance Confidence Index,Employee Development,Neither completely dominates,-0.008050173746840989,0.0004112980132070579
+Performance Confidence Index,Employee Voice,Neither completely dominates,-0.01103946130803418,0.00025663349984812733
+Performance Confidence Index,Employee Welfare,Neither completely dominates,-0.0035102352149666994,0.00048066793228764004
+Performance Confidence Index,Work-Life Support,Neither completely dominates,-0.011680558089813073,5.536029443675705e-05
+Performance Confidence Index,Autonomy,Neither completely dominates,-0.003173883883284545,0.0007331019137146698
+Performance Confidence Index,Accountability,Neither completely dominates,-0.003196256035380233,0.00044586623078917906
+Performance Confidence Index,Goal Clarity,Neither completely dominates,-0.00538483516193386,0.00034383268066244185
+Performance Confidence Index,Performance Feedback,Neither completely dominates,-0.004530696640722623,0.00039445151574855203
+Performance Confidence Index,Recognition,Neither completely dominates,-0.012035076385590487,0.00018324420632419292
+Performance Confidence Index,Cooperation,Neither completely dominates,-0.0007784170338359722,0.0023802122074125676
+Performance Confidence Index,Customer Responsiveness,Neither completely dominates,-0.00018193997039315374,0.0007278850282711677
+Performance Confidence Index,Merit Principles,Neither completely dominates,-0.004237099453558343,0.0005942098158519121
+Performance Confidence Index,Performance Resources,Neither completely dominates,-0.004289393755525124,0.0006930486275568068
+Performance Confidence Index,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Performance Confidence Index",-0.021252393956361658,-0.010370851901512677
+Performance Confidence Index,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.006730502385187409,7.750273993425982e-06
+Performance Confidence Index,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Performance Confidence Index,-0.007640435552817303,-0.00028055664615048853
+Performance Confidence Index,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0006461471203334061,0.008288307575516388
+Employee Development,Employee Voice,Neither completely dominates,-0.003098683811494845,0.0007374911397429497
+Employee Development,Employee Welfare,Neither completely dominates,-0.0004364858340272816,0.005404237479346765
+Employee Development,Work-Life Support,Neither completely dominates,-0.0036453147503252674,0.0001351425059135103
+Employee Development,Autonomy,Neither completely dominates,-0.0003460424755926915,0.007040443240777933
+Employee Development,Accountability,Neither completely dominates,-0.000335332195761949,0.005262137167857842
+Employee Development,Goal Clarity,Neither completely dominates,-0.0004162461824306768,0.0031948173034569427
+Employee Development,Performance Feedback,Neither completely dominates,-0.00020782867504555436,0.004788154632228075
+Employee Development,Recognition,Neither completely dominates,-0.0040168053901054115,0.00022156493282541462
+Employee Development,Cooperation,Neither completely dominates,-0.0007939236845521738,0.010415455546900373
+Employee Development,Customer Responsiveness,Neither completely dominates,-0.00020103718493088424,0.008659092618203322
+Employee Development,Merit Principles,Neither completely dominates,-0.00046511848725286353,0.004379105288227662
+Employee Development,Performance Resources,Neither completely dominates,-0.00047302505068767126,0.0044183192377924355
+Employee Development,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Employee Development",-0.01512112079522477,-0.010391710673538335
+Employee Development,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.0014416325477735643,0.0017717092010353583
+Employee Development,The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.0025979851227390764,0.0010686368912323774
+Employee Development,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0007183441873268963,0.016323550915004193
+Employee Voice,Employee Welfare,Neither completely dominates,-0.00029262415574172335,0.008362365512478815
+Employee Voice,Work-Life Support,Neither completely dominates,-0.0017303703787010967,0.00024985561414210544
+Employee Voice,Autonomy,Neither completely dominates,-0.00029800652769935293,0.010044661209324308
+Employee Voice,Accountability,Neither completely dominates,-0.0004949025000413193,0.008264539403108815
+Employee Voice,Goal Clarity,Neither completely dominates,-0.00032926611903283387,0.005953726640128115
+Employee Voice,Performance Feedback,Neither completely dominates,-0.0003365936243695869,0.0068219943086557
+Employee Voice,Recognition,Neither completely dominates,-0.001738941577509756,0.0005233007663138292
+Employee Voice,Cooperation,Neither completely dominates,-0.0007858196104493093,0.013419673515446748
+Employee Voice,Customer Responsiveness,Neither completely dominates,-0.00023877852004745154,0.011617220651335372
+Employee Voice,Merit Principles,Neither completely dominates,-0.00046254426659666364,0.007351813722791381
+Employee Voice,Performance Resources,Neither completely dominates,-0.0006381519630921373,0.006858123669281542
+Employee Voice,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Employee Voice",-0.013774189907214789,-0.009270664703599923
+Employee Voice,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.000814292011105118,0.004331387280818954
+Employee Voice,The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.0012202003367981808,0.004072854859778752
+Employee Voice,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0005638452643348252,0.019327768883550568
+Employee Welfare,Work-Life Support,Neither completely dominates,-0.008950468708815334,0.00025970355942327855
+Employee Welfare,Autonomy,Neither completely dominates,-0.0008615957349576917,0.001767414486869949
+Employee Welfare,Accountability,Neither completely dominates,-0.001578096960057264,0.0020082006011691994
+Employee Welfare,Goal Clarity,Neither completely dominates,-0.0027388988944396352,0.0004013626874355865
+Employee Welfare,Performance Feedback,Neither completely dominates,-0.0019997130693067237,0.0019918458776879075
+Employee Welfare,Recognition,Neither completely dominates,-0.009304987004592749,0.00032334338079388625
+Employee Welfare,Cooperation,Neither completely dominates,-0.0008151277781043298,0.005110301588410306
+Employee Welfare,Customer Responsiveness,Neither completely dominates,-0.00020001799119779423,0.004173724490083243
+Employee Welfare,Merit Principles,Neither completely dominates,-0.001025132191119103,0.0006762224601742708
+Employee Welfare,Performance Resources,Neither completely dominates,-0.0016434574880308996,0.0011294607195882211
+Employee Welfare,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Employee Welfare",-0.017901710621320857,-0.010356362857630093
+Employee Welfare,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.004084566117693185,0.00019763677327391815
+Employee Welfare,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Employee Welfare,-0.004500394612807561,-0.0001280870617210647
+Employee Welfare,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0006568654524896321,0.011018396956514126
+Work-Life Support,Autonomy,Neither completely dominates,-0.00018284939830354174,0.0106857579911032
+Work-Life Support,Accountability,Neither completely dominates,-9.279907405852772e-05,0.008905636184887707
+Work-Life Support,Goal Clarity,Neither completely dominates,-6.246391648739857e-05,0.006594823421907007
+Work-Life Support,Performance Feedback,Work-Life Support completely dominates Performance Feedback,6.975308174492212e-06,0.007355668169215502
+Work-Life Support,Recognition,Neither completely dominates,-0.0008803337494405795,0.0007854610021795008
+Work-Life Support,Cooperation,Neither completely dominates,-0.0005157145491985135,0.01406077029722564
+Work-Life Support,Customer Responsiveness,Neither completely dominates,-0.0001279475427968732,0.012230888647525274
+Work-Life Support,Merit Principles,Neither completely dominates,-0.0003507712642480468,0.007992910504570273
+Work-Life Support,Performance Resources,Neither completely dominates,-0.0005406333612841402,0.007499220451060435
+Work-Life Support,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Work-Life Support",-0.012835374728148496,-0.008776687878167943
+Work-Life Support,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.0004969172250643972,0.004972484062597846
+Work-Life Support,The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.0008174989553567241,0.004713951641557645
+Work-Life Support,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0003310878185812244,0.01996886566532946
+Autonomy,Accountability,Neither completely dominates,-0.0017801218062154928,0.0008993082284413437
+Autonomy,Goal Clarity,Neither completely dominates,-0.004090934569196193,0.0005611444965745588
+Autonomy,Performance Feedback,Neither completely dominates,-0.003330089821887698,0.0010610027353840194
+Autonomy,Recognition,Neither completely dominates,-0.011040276286880615,0.0002660513564007802
+Autonomy,Cooperation,Neither completely dominates,-0.0006669987674916625,0.004289334657840916
+Autonomy,Customer Responsiveness,Neither completely dominates,-0.0002710304980176742,0.003698933246506053
+Autonomy,Merit Principles,Neither completely dominates,-0.0026928474865329267,0.0009734844657082152
+Autonomy,Performance Resources,Neither completely dominates,-0.0031865375400427654,0.0006446339262435492
+Autonomy,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Autonomy",-0.019462445869271143,-0.010194662159170718
+Autonomy,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.005713273928505354,0.00018766136496960184
+Autonomy,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Autonomy,-0.005971806349545555,-0.00020923597700422958
+Autonomy,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.000814203422014749,0.00928310767422626
+Accountability,Goal Clarity,Neither completely dominates,-0.002686786126635223,0.0006705744549441797
+Accountability,Performance Feedback,Neither completely dominates,-0.0015499680156722054,0.0005172688125954505
+Accountability,Recognition,Neither completely dominates,-0.009260154480665122,0.00033895045077715624
+Accountability,Cooperation,Neither completely dominates,-0.0008237368745696583,0.005155134112337933
+Accountability,Customer Responsiveness,Neither completely dominates,-0.00023741207212397974,0.003596138033597684
+Accountability,Merit Principles,Neither completely dominates,-0.0018059939004561737,0.0012215487295238851
+Accountability,Performance Resources,Neither completely dominates,-0.0016584655320522577,0.001229759715845706
+Accountability,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Accountability",-0.01898440306526896,-0.010362810337477414
+Accountability,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.0047681606175776145,0.00010687683970019013
+Accountability,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Accountability,-0.00539890974187239,-0.00018344426929967766
+Accountability,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.000673000639769529,0.011063229480441753
+Goal Clarity,Performance Feedback,Neither completely dominates,-0.001682817258324542,0.0029212476369928145
+Goal Clarity,Recognition,Neither completely dominates,-0.006949341717684422,0.00019408826579665056
+Goal Clarity,Cooperation,Neither completely dominates,-0.0008130786083844453,0.007542739741690098
+Goal Clarity,Customer Responsiveness,Neither completely dominates,-0.00017332945948295153,0.005993754033296193
+Goal Clarity,Merit Principles,Neither completely dominates,-0.0006069224194028382,0.0017137667033205323
+Goal Clarity,Performance Resources,Neither completely dominates,-0.0005939104497431555,0.0018183019613175755
+Goal Clarity,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Goal Clarity",-0.0171207426428013,-0.010391046786026079
+Goal Clarity,My organization is successful at accomplishing its mission (Q37),My organization is successful at accomplishing its mission (Q37) completely dominates Goal Clarity,-0.002498140811624111,-2.0872494308397938e-05
+Goal Clarity,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Goal Clarity,-0.003333580879548697,-0.0003147272852837557
+Goal Clarity,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0007199378237471438,0.013374042243422453
+Performance Feedback,Recognition,Neither completely dominates,-0.007720217813483945,0.00020673867972665488
+Performance Feedback,Cooperation,Neither completely dominates,-0.0007156604674314233,0.006705102128010138
+Performance Feedback,Customer Responsiveness,Neither completely dominates,-0.00022925589794151047,0.004928140325921119
+Performance Feedback,Merit Principles,Neither completely dominates,-0.001888048854433843,0.001586427422699023
+Performance Feedback,Performance Resources,Neither completely dominates,-0.0019608953389160626,0.0014996901097106483
+Performance Feedback,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Performance Feedback",-0.01914466168856692,-0.010414843393513624
+Performance Feedback,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.0049481432079660735,4.8460260388325654e-05
+Performance Feedback,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Performance Feedback,-0.005709522363968014,-0.0002553928073910153
+Performance Feedback,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0007227367337201973,0.012613197496113959
+Recognition,Cooperation,Neither completely dominates,-0.0006116057680258039,0.014415288593003055
+Recognition,Customer Responsiveness,Neither completely dominates,-0.00017822394786317503,0.012585406943302688
+Recognition,Merit Principles,Neither completely dominates,-0.00040457052925300246,0.008347428800347688
+Recognition,Performance Resources,Neither completely dominates,-0.0006293775404953919,0.00785373874683785
+Recognition,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Recognition",-0.012824308449141019,-0.008422169582390528
+Recognition,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.0009204186362407885,0.005327002358375261
+Recognition,The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.0011218037406933792,0.005068469937335059
+Recognition,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0003941786259407942,0.020323383961106875
+Cooperation,Customer Responsiveness,Neither completely dominates,-0.0018298816497003666,0.0006965634174545196
+Cooperation,Merit Principles,Neither completely dominates,-0.006067859792655367,0.0007145647640766188
+Cooperation,Performance Resources,Neither completely dominates,-0.0065615498461652055,0.0006150052004931864
+Cooperation,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Cooperation",-0.022837458175393583,-0.009974463716277707
+Cooperation,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.009088286234627794,0.000588680263467728
+Cooperation,The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.009346818655667995,0.00028593135619836563
+Cooperation,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0008860002941695096,0.00590809536810382
+Customer Responsiveness,Merit Principles,Neither completely dominates,-0.004777173949116512,0.0002598008130680722
+Customer Responsiveness,Performance Resources,Neither completely dominates,-0.004898312626887457,0.00038326856828645867
+Customer Responsiveness,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Customer Responsiveness",-0.021847936968876526,-0.010328547087625317
+Customer Responsiveness,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.007339421256549742,9.867670820442459e-05
+Customer Responsiveness,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Customer Responsiveness,-0.007888872239584755,-0.00021867074531407155
+Customer Responsiveness,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.0007247868868327789,0.007737977017804187
+Merit Principles,Performance Resources,Neither completely dominates,-0.0009898448065409696,0.001157717530386796
+Merit Principles,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Merit Principles",-0.017710804363216967,-0.010134199652182166
+Merit Principles,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.003522734926427247,0.00037369175862597
+Merit Principles,The approval process in my organization allows timely delivery of my work (Q41),The approval process in my organization allows timely delivery of my work (Q41) completely dominates Merit Principles,-0.004284114082429187,-7.251368269519526e-05
+Merit Principles,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.000749278601397986,0.011975955160759187
+Performance Resources,"Pay Satisfaction (Q71, from Global Satisfaction Index)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Performance Resources",-0.018167352862670214,-0.010156387173301175
+Performance Resources,My organization is successful at accomplishing its mission (Q37),Neither completely dominates,-0.003282321016644829,0.00047637065651875976
+Performance Resources,The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.004342318998107962,0.00016955427482075874
+Performance Resources,"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.000760104676398303,0.012469645214269026
+"Pay Satisfaction (Q71, from Global Satisfaction Index)",My organization is successful at accomplishing its mission (Q37),"Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates My organization is successful at accomplishing its mission (Q37)",0.009936883202921437,0.01632339328644399
+"Pay Satisfaction (Q71, from Global Satisfaction Index)",The approval process in my organization allows timely delivery of my work (Q41),"Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates The approval process in my organization allows timely delivery of my work (Q41)",0.009674768073406205,0.014372106243896926
+"Pay Satisfaction (Q71, from Global Satisfaction Index)","Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)","Pay Satisfaction (Q71, from Global Satisfaction Index) completely dominates Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",0.010059002686120658,0.028745553543497403
+My organization is successful at accomplishing its mission (Q37),The approval process in my organization allows timely delivery of my work (Q41),Neither completely dominates,-0.002091542256672175,0.00015078123290707124
+My organization is successful at accomplishing its mission (Q37),"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-0.00038418689065508604,0.014996381602731614
+The approval process in my organization allows timely delivery of my work (Q41),"Telework schedule (Q91, block of 3 dummies; reference = 3, does not telework)",Neither completely dominates,-1.230930516544354e-05,0.015254914023771816
