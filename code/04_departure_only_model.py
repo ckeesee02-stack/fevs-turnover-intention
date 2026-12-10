@@ -1,4 +1,4 @@
-"""Step 04: Departure Only model (2024), Departure Only.
+"""Step 04: Departure Only model (2024).
 
 Outcome: 1 = planning to leave the federal government (DLEAVING = D);
 0 = staying in federal service, whether planning to stay in the agency (A)
