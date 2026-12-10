@@ -64,15 +64,15 @@ def main():
           f"D = {counts.get('D', 0):,}; n = {len(df):,}")
     summary = [{"quantity": "n", "value": len(df)}]
 
-    # 1. Agency view dominance
+    # 1. Agency Transfer + Departure dominance
     tab, full = dominance_table(X, df["agency_transfer_departure"].values,
                                 term_names, blocks)
     tab.to_csv("results/dominance_agency_2023.csv", index=False)
     pct, rank = pay_row(tab)
-    summary += [{"quantity": "Agency view LPM R-squared", "value": round(full, 5)},
-                {"quantity": "Agency view Pay Satisfaction percent of R-squared", "value": round(pct, 2)},
-                {"quantity": "Agency view Pay Satisfaction rank", "value": rank}]
-    print(f"2023 agency view: R-squared = {full:.5f}; Pay {pct:.2f} percent, rank {rank}")
+    summary += [{"quantity": "Agency Transfer + Departure LPM R-squared", "value": round(full, 5)},
+                {"quantity": "Agency Transfer + Departure Pay Satisfaction percent of R-squared", "value": round(pct, 2)},
+                {"quantity": "Agency Transfer + Departure Pay Satisfaction rank", "value": rank}]
+    print(f"2023 Agency Transfer + Departure: R-squared = {full:.5f}; Pay {pct:.2f} percent, rank {rank}")
 
     # 2. Departure Only: logit + dominance + weighted dominance
     y = df["departure_only"].astype(float).values
